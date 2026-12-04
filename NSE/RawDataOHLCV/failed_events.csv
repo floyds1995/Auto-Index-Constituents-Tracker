@@ -434,3 +434,4 @@ date,weekday,category,detail,reason
 2026-10-20,Tuesday,HOLIDAY_NON_FIXED,,Market closed (NSE serves stale file)
 2026-11-10,Tuesday,HOLIDAY_NON_FIXED,,Market closed (NSE serves stale file)
 2026-11-24,Tuesday,HOLIDAY_NON_FIXED,,Market closed (NSE serves stale file)
+2026-12-03,Thursday,NETWORK_ERROR,,Recent date (1d old) — will retry. new: http_403 | old: http_403
