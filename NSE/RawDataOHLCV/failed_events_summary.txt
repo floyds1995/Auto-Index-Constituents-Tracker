@@ -1,9 +1,9 @@
 NSE Equity Data — Failed Events Summary
-Generated: 2026-12-10T17:09:20Z
-Range:     1995-01-02 → 2026-12-09
+Generated: 2026-12-11T18:33:27Z
+Range:     1995-01-02 → 2026-12-10
 
-Expected weekdays:  8333
-Successfully on disk: 7899
+Expected weekdays:  8334
+Successfully on disk: 7900
 Missing (total):    434
 
 Breakdown by category:
@@ -43,4 +43,4 @@ Coverage by year:
   2023:  245 /  260  (94.2%)
   2024:  246 /  262  (93.9%)
   2025:  248 /  261  (95.0%)
-  2026:  230 /  245  (93.9%)
+  2026:  231 /  246  (93.9%)
