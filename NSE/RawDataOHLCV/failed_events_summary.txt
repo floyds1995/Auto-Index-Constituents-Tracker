@@ -1,6 +1,6 @@
 NSE Equity Data — Failed Events Summary
-Generated: 2026-12-27T09:16:25Z
-Range:     1995-01-02 → 2026-12-26
+Generated: 2026-12-28T10:11:02Z
+Range:     1995-01-02 → 2026-12-27
 
 Expected weekdays:  8345
 Successfully on disk: 7910
