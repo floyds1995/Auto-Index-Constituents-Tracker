@@ -7913,3 +7913,4 @@ date,location,rows,size_bytes,source,collected_at
 2026-12-29,parquet/2026-12.parquet,3608,2822522,new,consolidated
 2026-12-30,parquet/2026-12.parquet,3608,2822522,new,consolidated
 2026-12-31,parquet/2026-12.parquet,3596,2822522,new,consolidated
+2027-01-01,csv/2027-01/20270101.csv,3579,357919,new,2027-01-02T09:29:47Z
